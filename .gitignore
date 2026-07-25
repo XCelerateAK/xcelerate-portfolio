@@ -1,0 +1,8 @@
+# This is a docs-only showcase repo. Keep it that way — never commit product
+# source, secrets, or environment files here.
+.env
+.env.*
+*.key
+*.pem
+node_modules/
+.DS_Store
